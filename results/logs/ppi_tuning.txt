@@ -1,0 +1,5 @@
+2026-12-06 07:47:55 START experiments.ppi_tuning jobs=4 workers=4 time_limit=None
+2026-12-06 08:33:31 rc=0 s=2735 collins2007
+2026-12-06 08:42:07 rc=0 s=3252 gavin2006
+2026-12-06 09:15:10 rc=0 s=5235 krogan2006_core
+2026-12-06 10:11:52 rc=0 s=8637 krogan2006_extended

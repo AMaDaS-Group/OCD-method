@@ -1,0 +1,56 @@
+{
+ "dataset": "test1",
+ "net_id": "KT1_997001900_INJ",
+ "status": "ok",
+ "variants": {
+  "v3": {
+   "added": 434,
+   "false_added": 1,
+   "cover_sha1": "305ee2775538d59ad19325c44464b2279c37390d",
+   "stats": {
+    "n_communities": 60,
+    "coverage": 1.0,
+    "mean_memberships": 1.476,
+    "max_size": 40,
+    "nodes_outside_graph": 0
+   },
+   "scores": {
+    "onmi_mgh": 0.7601144345817396,
+    "onmi_lfk": 0.8369384501638666,
+    "omega": 0.7673668090350928,
+    "f1": 0.910273219545771,
+    "onf1": 0.8410404624277457,
+    "P_O": 0.9965753424657534,
+    "R_O": 0.7275,
+    "P_mem": 0.9979674796747967,
+    "R_mem": 0.8183333333333334
+   },
+   "seconds": 16.376196606011945
+  },
+  "ppi": {
+   "added": 573,
+   "false_added": 10,
+   "cover_sha1": "706ab7303fe9c08c8dd980d70efc20eb731aa4e1",
+   "stats": {
+    "n_communities": 64,
+    "coverage": 1.0,
+    "mean_memberships": 1.579,
+    "max_size": 41,
+    "nodes_outside_graph": 0
+   },
+   "scores": {
+    "onmi_mgh": 0.8108088280571101,
+    "onmi_lfk": 0.8423507615125564,
+    "omega": 0.8215673520900825,
+    "f1": 0.9116491475213944,
+    "onf1": 0.8847184986595175,
+    "P_O": 0.953757225433526,
+    "R_O": 0.825,
+    "P_mem": 0.981000633312223,
+    "R_mem": 0.8605555555555555
+   },
+   "seconds": 14.93378374799795
+  }
+ },
+ "matches_v3": true
+}
